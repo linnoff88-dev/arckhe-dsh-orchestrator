@@ -12,18 +12,18 @@ if [[ ! -f "$HOME/.dsh/settings.yaml" ]]; then
   sed \
     -e "s|__OPENROUTER_MODEL__|${DSH_OPENROUTER_MODEL:-openrouter/auto}|g" \
     -e "s|__OLLAMA_MODEL__|${DSH_OLLAMA_MODEL:-qwen3-coder:30b}|g" \
-    /opt/dsh-orchestrator/config/dsh-settings.yaml \
+    /opt/arckhe-dsh-orchestrator/config/dsh-settings.yaml \
     > "$HOME/.dsh/settings.yaml"
 fi
 
 if [[ ! -f "$HOME/.dsh/profiles/web/cordis.patch.yml" ]]; then
-  cp /opt/dsh-orchestrator/config/cordis.patch.yml "$HOME/.dsh/profiles/web/cordis.patch.yml"
+  cp /opt/arckhe-dsh-orchestrator/config/cordis.patch.yml "$HOME/.dsh/profiles/web/cordis.patch.yml"
 fi
 
 mkdir -p "$HOME/.dsh/skills"
-ln -sfn /opt/dsh-orchestrator/skills/dsh-orchestrator "$HOME/.dsh/skills/dsh-orchestrator"
+ln -sfn /opt/arckhe-dsh-orchestrator/skills/dsh-orchestrator "$HOME/.dsh/skills/dsh-orchestrator"
 
-node /opt/dsh-orchestrator/src/server.mjs &
+node /opt/arckhe-dsh-orchestrator/src/server.mjs &
 server_pid=$!
 socat TCP-LISTEN:9081,bind=0.0.0.0,reuseaddr,fork TCP:127.0.0.1:9080 &
 socat_pid=$!

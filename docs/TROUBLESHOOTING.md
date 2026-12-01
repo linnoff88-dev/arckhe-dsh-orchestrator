@@ -35,7 +35,7 @@ Confira:
 
 ```bash
 docker compose exec runtime sed -n '1,120p' /home/agent/.dsh/profiles/web/cordis.patch.yml
-docker compose exec runtime node /opt/dsh-orchestrator/bin/orchestrator-mcp.mjs
+docker compose exec runtime node /opt/arckhe-dsh-orchestrator/bin/orchestrator-mcp.mjs
 ```
 
 No segundo comando, envie uma linha JSON-RPC `initialize`. Veja os logs do DSH para erros do plugin `@deepseek-ai/dsh-mcp-client`.

@@ -14,7 +14,7 @@ if [[ ! -f "$ENV_FILE" ]]; then
   umask 077
   token="$(od -An -N32 -tx1 /dev/urandom | tr -d ' \n')"
   projects_dir="${PROJECTS_DIR:-$(dirname "$ROOT_DIR")}"
-  runtime_home_dir="${XDG_DATA_HOME:-$HOME/.local/share}/dsh-orchestrator/home"
+  runtime_home_dir="${XDG_DATA_HOME:-$HOME/.local/share}/arckhe-dsh-orchestrator/home"
   runtime_uid="$(id -u)"
   runtime_gid="$(id -g)"
   port_available() { ! (exec 3<>"/dev/tcp/127.0.0.1/$1") >/dev/null 2>&1; }
