@@ -4,7 +4,7 @@
 
 ## 📖 User Guide
 
-Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/
+Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-dsh-orchestrator/
 
 Local, reproducible, self-contained environment for using:
 
