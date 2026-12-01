@@ -1,4 +1,4 @@
-[![arckhe-dsh-orchestrator — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-dsh-orchestrator/)
+[![arckhe-dsh-orchestrator — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-dsh-orchestrator/guia/index.html)
 
 # DSH Orchestrator
 
